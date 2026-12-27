@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this dataset in research, articles, charts, or software, please cite it using the metadata below."
+type: dataset
+title: "RankedAITool Verified AI Tool Pricing & No-Card Free Tier Dataset"
+version: "2026.12.27"
+date-released: "2026-12-27"
+license: CC-BY-4.0
+license-url: "https://creativecommons.org/licenses/by/4.0/"
+url: "https://rankedaitool.com/rankings/entry-price"
+repository-code: "https://github.com/xiaoyang111222/rankedaitool"
+authors:
+  - name: "RankedAITool Editorial Team"
+    website: "https://rankedaitool.com"
+    email: "hello@rankedaitool.com"
+abstract: "Human-verified pricing records for 106 AI tools across six categories (writing, image, video, coding, research, meetings), paired with 98 dated hands-on free-tier tests conducted without entering a credit card."
+keywords:
+  - ai-tools
+  - saas-pricing
+  - freemium
+  - free-tier
+  - pricing-dataset
+  - open-data
